@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-page="job">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job details · CareerBridge</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="CareerBridge Home">
+        <img src="assets/logo.svg" alt="" class="brand-logo" />
+        <span class="brand-name">CareerBridge</span>
+      </a>
+      <nav aria-label="Primary" class="nav">
+        <a href="jobs.html">Jobs</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="jobs.html#post-job" class="btn btn-outline small">Post a Job</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="site-main">
+
+    <section class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> › <a href="jobs.html">Jobs</a> › <span id="jobCrumb">Loading…</span>
+      </nav>
+
+      <article class="job-hero" id="jobHero">
+        <div class="job-hero__head">
+          <div class="company-logo" id="companyLogo" aria-hidden="true">CB</div>
+          <div>
+            <h1 id="jobTitle">Loading…</h1>
+            <p class="muted" id="jobMeta">—</p>
+          </div>
+        </div>
+        <a id="applyBtn" class="btn">Apply now</a>
+      </article>
+
+      <div class="job-grid">
+        <section class="job-body" id="jobBody"></section>
+        <aside class="job-aside">
+          <div class="card">
+            <h3>Role highlights</h3>
+            <ul id="highlights" class="bullet"></ul>
+          </div>
+          <div class="card">
+            <h3>Share</h3>
+            <div class="share">
+              <a id="shareCopy" class="btn btn-ghost small">Copy link</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer" role="contentinfo" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand--footer">
+          <img src="assets/logo.svg" alt="" class="brand-logo" />
+          <span class="brand-name">CareerBridge</span>
+        </div>
+        <p class="muted">A simple, modern front‑end for browsing jobs and submitting applications.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <ul class="link-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="link-list">
+          <li><a href="mailto:hello@careerbridge.example">hello@careerbridge.example</a></li>
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> CareerBridge. For demo purposes only.</small>
+    </div>
+  </footer>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
